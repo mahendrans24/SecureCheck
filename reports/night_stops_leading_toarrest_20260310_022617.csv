@@ -1,0 +1,5 @@
+time_of_day,total_stops,arrests,arrest_rate_percent
+Morning,66240,33772.0,50.98
+Evening,54000,27108.0,50.2
+Afternoon,43272,21624.0,49.97
+Night,98640,48880.0,49.55

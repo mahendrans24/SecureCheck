@@ -1,0 +1,121 @@
+country_name,age_group,driver_gender,driver_race,total_stops
+Canada,41-60,F,White,3008
+Canada,60+,F,Asian,2932
+Canada,60+,F,Other,2872
+Canada,60+,F,Hispanic,2872
+Canada,60+,M,Other,2856
+Canada,60+,M,White,2852
+Canada,41-60,M,Black,2848
+Canada,41-60,M,Hispanic,2828
+Canada,41-60,F,Other,2824
+Canada,60+,M,Black,2808
+Canada,60+,F,White,2796
+Canada,41-60,F,Hispanic,2768
+Canada,60+,F,Black,2736
+Canada,41-60,F,Asian,2724
+Canada,41-60,M,Other,2716
+Canada,41-60,M,White,2712
+Canada,60+,M,Asian,2704
+Canada,41-60,M,Asian,2700
+Canada,60+,M,Hispanic,2664
+Canada,41-60,F,Black,2616
+Canada,25-40,M,Hispanic,2320
+Canada,25-40,M,Other,2256
+Canada,25-40,M,White,2252
+Canada,25-40,F,Asian,2248
+Canada,25-40,F,Hispanic,2244
+Canada,25-40,F,Black,2224
+Canada,25-40,M,Asian,2208
+Canada,25-40,M,Black,2188
+Canada,25-40,F,White,2172
+Canada,25-40,F,Other,2108
+Canada,Under 25,F,Other,1080
+Canada,Under 25,M,Black,1048
+Canada,Under 25,F,White,1008
+Canada,Under 25,M,Hispanic,1004
+Canada,Under 25,F,Asian,976
+Canada,Under 25,M,White,916
+Canada,Under 25,F,Black,900
+Canada,Under 25,M,Asian,884
+Canada,Under 25,F,Hispanic,880
+Canada,Under 25,M,Other,880
+India,41-60,F,Black,2972
+India,60+,M,Black,2920
+India,41-60,F,Hispanic,2900
+India,41-60,F,White,2888
+India,60+,F,Hispanic,2872
+India,41-60,F,Asian,2860
+India,60+,M,Hispanic,2844
+India,41-60,M,Other,2832
+India,60+,F,Other,2812
+India,60+,M,White,2808
+India,41-60,F,Other,2796
+India,60+,F,Asian,2796
+India,41-60,M,Black,2780
+India,60+,M,Asian,2760
+India,41-60,M,White,2748
+India,41-60,M,Asian,2744
+India,41-60,M,Hispanic,2736
+India,60+,F,Black,2724
+India,60+,M,Other,2716
+India,60+,F,White,2596
+India,25-40,F,Asian,2524
+India,25-40,M,Asian,2316
+India,25-40,M,Other,2260
+India,25-40,M,White,2248
+India,25-40,F,Black,2224
+India,25-40,F,Other,2200
+India,25-40,M,Black,2180
+India,25-40,M,Hispanic,2176
+India,25-40,F,Hispanic,2176
+India,25-40,F,White,2176
+India,Under 25,M,Hispanic,1024
+India,Under 25,M,Other,988
+India,Under 25,F,White,976
+India,Under 25,F,Asian,948
+India,Under 25,M,White,944
+India,Under 25,M,Black,940
+India,Under 25,F,Black,932
+India,Under 25,F,Other,904
+India,Under 25,F,Hispanic,896
+India,Under 25,M,Asian,856
+USA,60+,M,Other,2920
+USA,60+,F,White,2880
+USA,41-60,F,White,2876
+USA,41-60,M,Asian,2868
+USA,41-60,F,Black,2852
+USA,60+,M,Black,2848
+USA,60+,F,Asian,2848
+USA,60+,M,White,2836
+USA,41-60,M,Other,2832
+USA,41-60,F,Hispanic,2820
+USA,41-60,M,White,2804
+USA,41-60,M,Black,2760
+USA,60+,M,Asian,2708
+USA,41-60,F,Other,2704
+USA,60+,F,Other,2680
+USA,60+,F,Hispanic,2680
+USA,60+,F,Black,2656
+USA,41-60,M,Hispanic,2616
+USA,41-60,F,Asian,2540
+USA,60+,M,Hispanic,2480
+USA,25-40,F,Black,2296
+USA,25-40,F,Asian,2296
+USA,25-40,M,Hispanic,2224
+USA,25-40,M,Other,2224
+USA,25-40,F,Hispanic,2188
+USA,25-40,M,White,2180
+USA,25-40,F,Other,2176
+USA,25-40,M,Asian,2140
+USA,25-40,M,Black,2096
+USA,25-40,F,White,2068
+USA,Under 25,F,White,1044
+USA,Under 25,M,Black,1032
+USA,Under 25,F,Hispanic,972
+USA,Under 25,M,Asian,960
+USA,Under 25,F,Black,944
+USA,Under 25,F,Other,940
+USA,Under 25,M,Other,912
+USA,Under 25,F,Asian,904
+USA,Under 25,M,White,884
+USA,Under 25,M,Hispanic,840
