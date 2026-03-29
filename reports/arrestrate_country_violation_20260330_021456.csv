@@ -1,0 +1,16 @@
+country_name,violation_type,total_stops,total_arrests,arrest_rate
+Canada,DUI,4414,2257.0,51.13
+Canada,Seatbelt,4421,2231.0,50.46
+Canada,Other,4371,2198.0,50.29
+Canada,Speeding,4375,2185.0,49.94
+Canada,Signal,4327,2128.0,49.18
+India,DUI,4420,2247.0,50.84
+India,Speeding,4358,2212.0,50.76
+India,Signal,4444,2251.0,50.65
+India,Seatbelt,4345,2197.0,50.56
+India,Other,4431,2184.0,49.29
+USA,Seatbelt,4241,2145.0,50.58
+USA,Signal,4341,2170.0,49.99
+USA,Speeding,4417,2201.0,49.83
+USA,DUI,4241,2106.0,49.66
+USA,Other,4392,2134.0,48.59

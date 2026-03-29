@@ -1,0 +1,6 @@
+violation_type,total_stops,searches,search_rate,arrests,arrest_rate
+Seatbelt,13007,6562.0,50.45,6573.0,50.53
+Speeding,13150,6573.0,49.98,6598.0,50.17
+Other,13194,6576.0,49.84,6516.0,49.39
+Signal,13112,6509.0,49.64,6549.0,49.95
+DUI,13075,6481.0,49.57,6610.0,50.55
